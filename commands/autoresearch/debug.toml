@@ -1,0 +1,2 @@
+description = "Autonomous bug-hunting loop — scientific method + iterative investigation."
+prompt = "Use the autoresearch:debug skill for autonomous bug hunting."

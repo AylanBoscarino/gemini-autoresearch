@@ -1,0 +1,2 @@
+description = "Autonomous documentation engine — scout, generate, update, validate."
+prompt = "Use the autoresearch:learn skill to scout and update documentation."

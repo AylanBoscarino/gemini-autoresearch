@@ -1,0 +1,2 @@
+description = "Multi-persona prediction and analysis."
+prompt = "Use the autoresearch:predict skill for multi-persona analysis."

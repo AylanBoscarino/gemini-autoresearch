@@ -1,0 +1,7 @@
+{
+  "name": "gemini-autoresearch",
+  "version": "1.0.0",
+  "description": "Autonomous improvement engine for Gemini CLI.",
+  "author": "AylanBoscarino",
+  "license": "MIT"
+}

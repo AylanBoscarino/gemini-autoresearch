@@ -1,0 +1,2 @@
+description = "Interactive wizard to define Goal, Scope, Metric, and Verification."
+prompt = "Use the autoresearch:plan skill to start an interactive wizard for goal and metric definition."

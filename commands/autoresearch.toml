@@ -1,0 +1,2 @@
+description = "Run the autonomous iteration loop (unlimited). Add 'Iterations: N' to stop after N."
+prompt = "Use the autoresearch skill to run the autonomous iteration loop. Focus on the metric and goal provided by the user."

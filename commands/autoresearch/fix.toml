@@ -1,0 +1,2 @@
+description = "Autonomous fix loop — iteratively repair errors until zero remain."
+prompt = "Use the autoresearch:fix skill for an autonomous repair loop."

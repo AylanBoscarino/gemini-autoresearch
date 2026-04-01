@@ -1,0 +1,2 @@
+description = "Autonomous STRIDE + OWASP + red-team security audit."
+prompt = "Use the autoresearch:security skill to perform an autonomous security audit."
